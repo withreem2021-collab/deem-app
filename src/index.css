@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deem-ink: #152d2b;
+  --color-deem-muted: #5d706c;
+  --color-deem-line: #dfe7e3;
+  --color-deem-paper: #ffffff;
+  --color-deem-mist: #f4f7f5;
+  --color-deem-deep: #064e3b;
+  --color-deem-deep-2: #0b3b31;
+  --color-deem-teal: #0f9f8f;
+  --color-deem-teal-bright: #13b8a6;
+  --color-deem-teal-soft: #e2f5f2;
+  --color-deem-gold: #d99b26;
+  --color-deem-gold-bright: #f2b84b;
+  --color-deem-gold-soft: #fdf4e1;
+  --color-deem-coral: #d85747;
+  --color-deem-coral-bright: #eb6a5b;
+  --color-deem-coral-soft: #fcebe8;
+
+  --font-display: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-deem-mist);
+    color: var(--color-deem-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-deem-teal-bright);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes loop-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes panel-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-loop-spin {
+  animation: loop-spin-slow 46s linear infinite;
+}
+
+.animate-toast-in {
+  animation: toast-in 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-panel-fade {
+  animation: panel-fade 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-loop-spin,
+  .animate-toast-in,
+  .animate-panel-fade {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Google Translate Website Element: hide default container, banner, tooltips & branding */
+#google_translate_element {
+  position: fixed !important;
+  top: -9999px !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame,
+iframe.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf-ti6hGc,
+.VIpgJd-ZVi9od-l4eHX-hSRGPd,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-tooltip,
+.goog-tooltip:hover,
+.goog-te-gadget,
+.goog-logo-link {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  width: 0 !important;
+  pointer-events: none !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+html,
+body,
+html.translated-ltr body,
+html.translated-rtl body {
+  top: 0px !important;
+  position: static !important;
+  margin-top: 0px !important;
+}
+
+font {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}

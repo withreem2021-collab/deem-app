@@ -1,0 +1,6 @@
+{
+  "name": "دِيم | الاقتصاد الدائري المغلق",
+  "description": "منظومة دِيم الرقمية للاقتصاد الدائري المغلق — إنتاج ذكي (غِراس)، إنقاذ الفائض (وَفرة)، والتدوير المستدام (تَدوير).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
