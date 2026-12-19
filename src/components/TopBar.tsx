@@ -53,7 +53,7 @@ export function TopBar({
   }, [notifOpen]);
 
   return (
-    <header className="sticky top-0 z-10 h-16 bg-[#f4f7f5]/90 backdrop-blur-md border-b border-[#dfe7e3] px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+    <header className="sticky top-0 z-10 min-h-16 pt-[env(safe-area-inset-top)] bg-[#f4f7f5]/90 backdrop-blur-md border-b border-[#dfe7e3] px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
       {/* Contextual Breadcrumb / Mobile Brand */}
       <div className="flex items-center gap-2 min-w-0">
         <button

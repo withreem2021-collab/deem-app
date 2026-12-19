@@ -145,10 +145,10 @@ export function Sidebar({
         </div>
       </aside>
 
-      {/* Mobile Bottom Navigation (compact <= 64px) */}
+      {/* Mobile Bottom Navigation (compact <= 64px + safe-area) */}
       <nav
         aria-label="التنقل السريع للجوال"
-        className="lg:hidden fixed bottom-0 inset-x-0 z-30 h-16 bg-white/95 backdrop-blur-md border-t border-[#dfe7e3] grid grid-cols-6 px-1"
+        className="lg:hidden fixed bottom-0 inset-x-0 z-30 min-h-16 pb-[env(safe-area-inset-bottom)] bg-white/95 backdrop-blur-md border-t border-[#dfe7e3] grid grid-cols-6 px-1"
       >
         {NAV_ITEMS.map((item) => {
           const isActive = activePage === item.id;

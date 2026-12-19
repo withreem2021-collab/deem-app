@@ -54,7 +54,7 @@ export default function App() {
           onNavigate={store.setPage}
         />
 
-        <main className="flex-1 w-full max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-24 lg:pb-12">
+        <main className="flex-1 w-full max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-12">
           {store.page === 'overview' && (
             <OverviewView
               activities={store.activities}

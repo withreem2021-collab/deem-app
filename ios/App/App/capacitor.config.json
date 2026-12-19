@@ -1,0 +1,14 @@
+{
+	"appId": "com.deem.circular",
+	"appName": "دِيم",
+	"webDir": "dist",
+	"backgroundColor": "#f4f7f5",
+	"server": {
+		"iosScheme": "https"
+	},
+	"ios": {
+		"contentInset": "never",
+		"backgroundColor": "#f4f7f5"
+	},
+	"packageClassList": []
+}
